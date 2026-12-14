@@ -1,0 +1,16 @@
+server:
+  port: 8083
+spring:
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/creditdb
+services:
+  customer:
+    url: http://localhost:8081
+  transaction:
+    url: http://localhost:8084
+credit:
+  default-term-months: 1
+logging:
+  level:
+    com.bank: DEBUG
